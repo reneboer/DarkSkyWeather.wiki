@@ -14,4 +14,7 @@ To create a second instance of the plugin, you must create the device manually.
 
 ## Next steps
 
-After the initial install the message "DarkSky API key is not yet specified." will be shown. You have to obtain a DakrSky Weather API key and finish the [configuration](https://github.com/reneboer/DarkSkyWeather/wiki/Configuration).
+After the initial install the message "DarkSky API key is not yet specified." will be shown. You have to obtain a DarkSky Weather API key and finish the [configuration](https://github.com/reneboer/DarkSkyWeather/wiki/Configuration).
+
+Next to the DarkSky Weather device, the plugin will also create Temperature and Humidity child devices. It will look something like this.
+![Devices](https://github.com/reneboer/wikiImages/blob/master/DS_WikiImageDevices.png)
