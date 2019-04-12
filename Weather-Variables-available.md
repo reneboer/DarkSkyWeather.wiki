@@ -1,5 +1,5 @@
 Currently the following weather variables are available for use:
-Using SeriveID `urn:upnp-micasaverde-com:serviceId:Weather1`
+Using ServiceID `urn:upnp-micasaverde-com:serviceId:Weather1`
 * ApparentTemperature, degrees
 * CurrentCloudCover, percentage
 * CurrentDewPoint, degrees
