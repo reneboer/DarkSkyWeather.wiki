@@ -1,2 +1,19 @@
-## DarkSky Weather Plug-in Release Notes
+### V0.7 Changes (2019-04-10)
+* Added Vera UI7 support including Scenes and Notifications.
+* Added Settings tab to simplify configuration of the plugin.
+* Changed API request parameters to greatly reduce the returned data and speed up processing.
+* Fix: Initial Icon was not showing after install.
+* Fix: Stopped sending API requests before plugin was configured.
+
+### V0.5 Changes (2019-03-23)
+* Added WindGust, uvIndex, Visibility parameters
+
+### V0.4 Changes (2016-11-26)
+* a few bug fixes and exposes more DarkSky variables - thanks @MikeYeager
+
+### V0.3 Changes (2016-11-19)
+* automatic location setup by default - thanks @akbooer
+* default icon fix - thanks @NikV
+* state icons to reflect current weather - icons from icon8.com
+
 
