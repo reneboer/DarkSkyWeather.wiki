@@ -1,3 +1,6 @@
+### V0.8 Changes (2019-04-16)
+* Above/below textual corrections in trigger labels.
+
 ### V0.7 Changes (2019-04-10)
 * Added Vera UI7 support including Scenes and Notifications.
 * Added Settings tab to simplify configuration of the plugin.
