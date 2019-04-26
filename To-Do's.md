@@ -4,3 +4,4 @@ These are some fixes/features for a next release;
 * Add more fields for daily forecasts; icon, wind, precipitation.
 * add number of days of forecast to settings.
 * Make variables on main display selectable.
+* Add device to openLuup Imperihome interface.
