@@ -12,6 +12,8 @@ Language determines the language of the condition messages. It does not change t
 
 When the units are set to `auto` the units of your location will be used. You can select an alternative units display.
 
+For more details on these settings and how they impact the units of the reported parameters have a look at the [DarkSky Weather API Documentation](https://darksky.net/dev/docs)
+
 If you change any of the above settings, the plugin will pick up the new values at the next scheduled update. If you want to changes to become effective immediately click the `Luup Reload` button.
 
 In case of issues you can set the Log level to `Debug`. More detailed messages will be written to the Vera log file instantly, no need to click the `Luup Reload` button. You can check the log file by typing http://[your Vera IP]/cgi-bin/cmh/log.sh?Device=LuaUPnP in your browser.
