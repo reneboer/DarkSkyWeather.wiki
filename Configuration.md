@@ -6,7 +6,7 @@ Normally you only need to enter the DarkSky API key in the `DarkSky Provider Key
 
 In case you want to report weather from a different location that your Vera you have to provide the `Location Latitude` and `Location Longitude` values of that alternative location. You can install multiple copies of the plugin and use different locations for each.
 
-The update interval determines how often a call to the DarkSky API is made. The current weather data is updated at DarkSky every five minutes, so shorter that that is not useful. 
+The update interval determines how often a call to the DarkSky API is made. The current weather data is updated at DarkSky every five minutes, so shorter than that is not useful. 
 
 Language determines the language of the condition messages. It does not change the plugin language.
 
