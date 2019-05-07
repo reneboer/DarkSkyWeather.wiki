@@ -12,7 +12,11 @@ Language determines the language of the condition messages. It does not change t
 
 When the units are set to `auto` the units of your location will be used. You can select an alternative units display.
 
-For more details on these settings and how they impact the units of the reported parameters have a look at the [DarkSky Weather API Documentation](https://darksky.net/dev/docs)
+For more details on these settings and how they impact the units of the reported parameters have a look at the [DarkSky Weather API Documentation](https://darksky.net/dev/docs).
+
+Using `Forecast days` you can indicate how many days of forecast data to process and store in variables. When selecting `No forecast` only current weather data is processed. The `One day` forecast will add values stored as Today..., e.g. TodayTemperatureMax, TodayPressure. `Two days` will add Tomorrow.... Days 3 - 7 will show as Forecast.3.... to Forecast.7...
+
+In `Display line 1` and `Display line 2` you can select what parameters will show in the main device. The defaults are `Current Conditions` and `Current Pressure`, but you can select others like Wind values, Apparent Temperature, etc.
 
 If you change any of the above settings, the plugin will pick up the new values at the next scheduled update. If you want to changes to become effective immediately click the `Luup Reload` button.
 
