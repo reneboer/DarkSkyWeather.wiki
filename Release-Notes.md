@@ -1,3 +1,8 @@
+### V0.9 Changes (2019-05-07)
+* There are several selections for the two lines on the main device.
+* More values are read for the forecasts.
+* You can select up to 7 forecast day to include in the variables.
+
 ### V0.8 Changes (2019-04-16)
 * Above/below textual corrections in trigger labels.
 
