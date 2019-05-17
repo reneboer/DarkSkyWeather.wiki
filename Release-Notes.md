@@ -1,3 +1,10 @@
+### V1.0 Changes (2019-05-17)
+* Added support for selectable child devices.
+* Minor DarkSky API call optimization suppressing response data we do not process.
+* Changed all currently to start with Currently as prefix. This changed variables; `ApparentTemperature`, `Humidity`, `Ozone`, `uvIndex`, `Visibility`, `PrecipIntensity`, `PrecipProbability`, `PrecipType`, `WindBearing`, `WindSpeed` and `WindGust`.
+* All variables use the Weather Service ID. This changed the variables; `CurrentPressure`, `CurrentTemperature` and `Humidity`.
+* Images are loaded from GitHub no longer from Vera. This means no icons when no Internet, but icons display remotely and in the Vera App. Also saves storage on the Vera.
+
 ### V0.9 Changes (2019-05-07)
 * There are several selections for the two lines on the main device.
 * More values are read for the forecasts.
