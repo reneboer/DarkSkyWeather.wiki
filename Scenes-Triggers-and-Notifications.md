@@ -11,4 +11,4 @@ There are a large number of events you can use as scene triggers and for notific
 * Wind gust speed goes above/below based on `WindGust`
 * Icon changes to based on `icon`
 
-Note: version 0.7 has some errors in the above definitions. Will be fixed in V0.8.
+Note: version 1.0 has some errors in the above definitions. Will be fixed in V1.2.
