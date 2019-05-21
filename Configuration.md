@@ -18,7 +18,9 @@ Using `Forecast days` you can indicate how many days of forecast data to process
 
 In `Display line 1` and `Display line 2` you can select what parameters will show in the main device. The defaults are `Current Conditions` and `Current Pressure`, but you can select others like Wind values, Apparent Temperature, etc.
 
-If you change any of the above settings, the plugin will pick up the new values at the next scheduled update. If you want to changes to become effective immediately click the `Luup Reload` button.
+In the `Child devices` multi select you can select the current values you want a separate sensor device created for. Hold the `Ctrl-key` to select or un-select multiple. The child devices will be created or removed after a Luup reload. A number of the sensors will show in the Vera and Imperihome apps. By default, no child devices are created.
+
+If you change any of the above settings, the plugin will pick up the new values at the next scheduled update. If you want to changes to become effective immediately, or changed the `Child device` click the `Luup Reload` button.
 
 In case of issues you can set the Log level to `Debug`. More detailed messages will be written to the Vera log file instantly, no need to click the `Luup Reload` button. You can check the log file by typing http://[your Vera IP]/cgi-bin/cmh/log.sh?Device=LuaUPnP in your browser.
 
