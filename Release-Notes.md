@@ -1,3 +1,6 @@
+### V1.3 Changes (2019-05-21)
+* Fix in main device Disaply Line updates for new variables.
+
 ### V1.2 Changes (2019-05-21)
 * Correction in D_DarkSkyWeather.json for new variables.
 * Settings variable type error fix causing updates to fail.
