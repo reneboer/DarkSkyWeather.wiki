@@ -1,3 +1,10 @@
+### V1.2 Changes (2019-05-21)
+* Correction in D_DarkSkyWeather.json for new variables.
+* Settings variable type error fix causing updates to fail.
+
+### V1.1 Changes (2019-05-20)
+* Not published
+
 ### V1.0 Changes (2019-05-17)
 * Added support for selectable child devices.
 * Minor DarkSky API call optimization suppressing response data we do not process.
