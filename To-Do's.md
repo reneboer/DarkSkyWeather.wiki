@@ -5,3 +5,4 @@ These are some fixes/features for a next release;
 * add number of days of forecast to settings. (in V0.9)
 * Make variables on main display selectable. (in V0.9)
 * Add device to openLuup Imperihome interface.
+* Fix variable mismatches in JSON display and events.
