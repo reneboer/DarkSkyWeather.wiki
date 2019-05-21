@@ -1,20 +1,23 @@
 Currently the following weather variables are available for use:
 Using ServiceID `urn:upnp-micasaverde-com:serviceId:Weather1`
-* ApparentTemperature, degrees
+* CurrentTemperature, degrees
+* CurrentApparentTemperature, degrees
 * CurrentCloudCover, percentage
 * CurrentDewPoint, degrees
+* CurrentHumidity, percent
 * icon, one of `clear-day`, `clear-night`, `rain`, `snow`, `sleet`, `wind`, `fog`, `cloudy`, `partly-cloudy-day`, or `partly-cloudy-night`
-* Ozone, dobson
-* uvIndex, 
-* Visibility, distance
-* PrecipIntensity, 
-* PrecipProbability, percent
-* PrecipType, string. E.g. `rain`, `snow`, etc.
+* CurrentOzone, dobson
+* CurrentuvIndex, 
+* CurrentVisibility, distance
+* CurrentPressure, sea-level pressure
+* CurrentPrecipIntensity, 
+* CurrentPrecipProbability, percent
+* CurrentPrecipType, string. E.g. `rain`, `snow`, etc.
 * CurrentConditions, string
 * LastUpdate, time stamp
-* WindBearing, direction
-* WindSpeed, speed
-* WindGust, speed
+* CurrentWindBearing, direction
+* CurrentWindSpeed, speed
+* CurrentWindGust, speed
 * WeekConditions, string
 
 For the forecasts the below values are returned for each of the selected forecast days. The prefix indicates the day of forecast. Day one is today's forecast where [pfx] = `Today`, for day two [pfx] =  `Tomorrow`, for day three [pfx] =  `Forecast.3.`, for day four [pfx] = `Forecast.4.`, and so on till [pfx] = `Forecast.7.` for day seven.
@@ -46,14 +49,27 @@ For the forecasts the below values are returned for each of the selected forecas
 * [pfx]WindGust, speed
 * [pfx]WindGustTime, time stamp 
 
-The variables with ServiceID `urn:micasaverde-com:serviceId:HumiditySensor1`:
-* CurrentLevel, percent
+The variables for the child devices are as follows:
 
-The variables with ServiceID `urn:upnp-org:serviceId:BarometerSensor1`:
-* CurrentPressure, sea-level pressure
+The Apparent Temp. child device
+* ServiceID `urn:upnp-org:serviceId:TemperatureSensor1:
+* Variable `CurrentTemperature`, degrees
 
-The variables with ServiceID `urn:upnp-org:serviceId:TemperatureSensor1:
-* CurrentTemperature, degrees
+The Temperature child device
+* ServiceID `urn:upnp-org:serviceId:TemperatureSensor1:
+* Variable `CurrentTemperature`, degrees
+
+The Humidity child device
+* ServiceID `urn:micasaverde-com:serviceId:HumiditySensor1`:
+* Variable `CurrentLevel`, percent
+
+The UV Index child device
+* ServiceID `urn:micasaverde-com:serviceId:LightSensor1`:
+* Variable `CurrentLevel`, percent
+
+The other child devices
+* ServiceID `urn:micasaverde-com:serviceId:GenericSensor1`:
+* Variable `CurrentLevel`
 
 If you want to do some automation based on weather conditions it is best to use the `icon` variable. The condition strings are free format text and language dependent making them unsuitable for automation. 
 
