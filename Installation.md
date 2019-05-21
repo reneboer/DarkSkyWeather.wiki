@@ -3,8 +3,8 @@ With version 0.7 this plug in is supporting Vera UI7 devices and is available on
 
 In case you have multiple locations you want to monitor the weather of, you have to install multiple instances of this plug-in. Simply go to My Apps. Choose the DarkSky Weather item and click Create another, and put the longitude and latitude of the second location in as explained in the Configuration chapter.
 
-Note: You can force install V1.2 by using this url. It will do the images as well (for UI7). Put in your Vera’s IP address, you must be on the local LAN, does not work remotely.
-http://VERA_IP/port_3480/data_request?id=action&serviceId=urn:micasaverde-com:serviceId:HomeAutomationGateway1&action=CreatePlugin&PluginNum=9231&Version=38162
+Note: You can force install V1.3 by using this url. It will do the images as well (for UI7). Put in your Vera’s IP address, you must be on the local LAN, does not work remotely.
+http://VERA_IP/port_3480/data_request?id=action&serviceId=urn:micasaverde-com:serviceId:HomeAutomationGateway1&action=CreatePlugin&PluginNum=9231&Version=38168
 
 ## Install on openLuup
 
