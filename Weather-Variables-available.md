@@ -14,32 +14,37 @@ Using ServiceID `urn:upnp-micasaverde-com:serviceId:Weather1`
 * CurrentPrecipProbability, percent
 * CurrentPrecipType, string. E.g. `rain`, `snow`, etc.
 * CurrentConditions, string
-* LastUpdate, time stamp
+* LastUpdate, time of last weather report
 * CurrentWindBearing, direction
 * CurrentWindSpeed, speed
 * CurrentWindGust, speed
 * WeekConditions, string
+* ReportedUnits, the units used for weather data. One of `si`, `us`, `ca`, `uk2`.
 
 For the forecasts the below values are returned for each of the selected forecast days. The prefix indicates the day of forecast. Day one is today's forecast where [pfx] = `Today`, for day two [pfx] =  `Tomorrow`, for day three [pfx] =  `Forecast.3.`, for day four [pfx] = `Forecast.4.`, and so on till [pfx] = `Forecast.7.` for day seven.
 * [pfx]Pressure, sea-level pressure
 * [pfx]Conditions, string
 * [pfx]Ozone, dobson
 * [pfx]uvIndex, 
-* [pfx]uvIndexTime, time stamp
+* [pfx]uvIndexTime, expected time of uvIndex
 * [pfx]Visibility, distance
 * [pfx]PrecipIntensity, 
 * [pfx]PrecipIntensityMax, 
-* [pfx]PrecipIntensityMaxTime, time stamp 
+* [pfx]PrecipIntensityMaxTime, expected time of PrecipIntensityMax
 * [pfx]PrecipProbability, percent
 * [pfx]PrecipType, string. E.g. `rain`, `snow`, etc.
-* [pfx]MaxTemp, degrees
-* [pfx]MaxTempTime, time stamp 
-* [pfx]MinTemp, degrees
-* [pfx]MinTempTime, time stamp 
+* [pfx]MaxTemp, the maximum temperature during a given date in degrees
+* [pfx]MaxTempTime, expected time of MaxTemp
+* [pfx]MinTemp, the minimum temperature during a given date in degrees
+* [pfx]MinTempTime, expected time of MinTemp
+* [pfx]HighTemp, the daytime high temperature in degrees
+* [pfx]HighTempTime, expected time of HighTemp
+* [pfx]LowTemp, overnight low temperature in degrees
+* [pfx]LowTempTime, expected time of LowTemp
 * [pfx]ApparentMaxTemp, degrees
-* [pfx]ApparentMaxTempTime, time stamp 
+* [pfx]ApparentMaxTempTime, expected time of ApparentMaxTemp
 * [pfx]ApparentMinTemp, degrees
-* [pfx]ApparentMinTempTime, time stamp 
+* [pfx]ApparentMinTempTime, expected time of ApparentMinTemp
 * [pfx]Icon, one of `clear-day`, `clear-night`, `rain`, `snow`, `sleet`, `wind`, `fog`, `cloudy`, `partly-cloudy-day`, or `partly-cloudy-night`
 * [pfx]CloudCover, percentage
 * [pfx]DewPoint, degrees
@@ -47,7 +52,7 @@ For the forecasts the below values are returned for each of the selected forecas
 * [pfx]WindBearing, direction
 * [pfx]WindSpeed, speed
 * [pfx]WindGust, speed
-* [pfx]WindGustTime, time stamp 
+* [pfx]WindGustTime, expected time of WindGust
 
 The variables for the child devices are as follows:
 
