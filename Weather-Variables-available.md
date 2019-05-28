@@ -26,7 +26,7 @@ For the forecasts the below values are returned for each of the selected forecas
 * [pfx]Conditions, string
 * [pfx]Ozone, dobson
 * [pfx]uvIndex, 
-* [pfx]uvIndexTime, expected time of uvIndex
+* [pfx]uvIndexTime, expected time of maximum uvIndex
 * [pfx]Visibility, distance
 * [pfx]PrecipIntensity, 
 * [pfx]PrecipIntensityMax, 
