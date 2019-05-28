@@ -57,11 +57,11 @@ For the forecasts the below values are returned for each of the selected forecas
 The variables for the child devices are as follows:
 
 The Apparent Temp. child device
-* ServiceID `urn:upnp-org:serviceId:TemperatureSensor1:
+* ServiceID `urn:upnp-org:serviceId:TemperatureSensor1`:
 * Variable `CurrentTemperature`, degrees
 
 The Temperature child device
-* ServiceID `urn:upnp-org:serviceId:TemperatureSensor1:
+* ServiceID `urn:upnp-org:serviceId:TemperatureSensor1`:
 * Variable `CurrentTemperature`, degrees
 
 The Humidity child device
