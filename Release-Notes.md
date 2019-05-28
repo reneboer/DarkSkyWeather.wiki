@@ -1,5 +1,10 @@
+### V1.4 Changes (2019-05-28)
+* Better DisplayLine update for multi variable child devices (wind,rain) as some could display previous pull data.
+* Added forecast LowTemp and forecast HighTemp.
+* Added ReportedUnits variable to show the units used for data.
+
 ### V1.3 Changes (2019-05-21)
-* Fix in main device Disaply Line updates for new variables.
+* Fix in main device Display Line updates for new variables.
 
 ### V1.2 Changes (2019-05-21)
 * Correction in D_DarkSkyWeather.json for new variables.
