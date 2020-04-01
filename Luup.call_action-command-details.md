@@ -1,4 +1,4 @@
-In LUA you can use the following luup.call_action commands in scenes LUUP code or your own plug ins: `SetUnits`, `SetLocation`, `SetPeriod`, `SetLanguage`, `SetProviderKey`, `SetLogLevel`.
+You can use the following luup.call_action commands in scenes LUUP code or your own plug ins: `SetUnits`, `SetLocation`, `SetPeriod`, `SetLanguage`, `SetProviderKey`, `SetLogLevel`.
 
 Note that all new values will only take effect at the next scheduled update call or when reloading luup. Exception is `SetLogLevel` which updates instantly.
 
